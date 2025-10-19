@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bidang Kurikulum - SMAN 103 Jakarta</title>
+  <meta name="description" content="Bidang Kurikulum SMAN 103 Jakarta - Profil, Program Kerja, Kegiatan">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div>
+        <h1>Bidang Kurikulum</h1>
+        <p>SMAN 103 Jakarta — Mendorong pembelajaran yang inovatif dan berkarakter</p>
+      </div>
+      <div style="margin-left:auto;opacity:0.9"> <!-- tempat logo jika ada -->
+      </div>
+    </div>
+    <nav class="main-nav">
+  <div class="container">
+    <a href="index.html" class="active">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="visi-misi.html">Visi & Misi</a>
+    <a href="tugas.html">Tugas & Fungsi</a>
+    <a href="program.html">Program</a>
+    <a href="struktur.html">Struktur</a>
+    <a href="kegiatan.html">Kegiatan</a>
+    <a href="peminatan.html">Paket Peminatan</a>
+    <a href="kontak.html">Kontak</a>
+  </div>
+</nav>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero section-card">
+      <div class="left">
+        <h2>Memajukan kualitas pembelajaran melalui kurikulum yang adaptif dan berkarakter</h2>
+        <p>Kami berkomitmen menerapkan praktik pembelajaran terbaik, pelatihan guru, dan inovasi kurikulum untuk menyiapkan peserta didik menjadi generasi unggul.</p>
+        <div class="cta">
+          <a href="visi-misi.html" class="btn">Pelajari Visi & Misi</a>
+          <a href="program.html" class="btn secondary">Program Kerja</a>
+        </div>
+      </div>
+      <div class="right">
+        <img src="images/P5-aja.png" alt="Penguatan Profil Pancasila" class="hero-img">
+      </div>
+    </section>
+
+    <section style="margin-top:1.5rem">
+      <h2>Sorotan Kegiatan</h2>
+  <div class="highlight">
+    <div class="photo-card">
+      <img src="images/UPACARA.png" alt="Upacara Bendera">
+      <p>Upacara Bendera”</p>
+    </div>
+
+    <div class="photo-card">
+      <img src="images/WhatsApp Image 2025-10-19 at 22.00.19_53649e74.jpg" alt="Modern Dance DBL">
+      <p>Modern Dance DBL</p>
+    </div>
+
+    <div class="photo-card">
+      <img src="images/P5 aja.png" alt="Penguatan PROFIL Pancasila">
+      <p>Penguatan Profil Pancasila</p>
+      </div>
+    </section>
+
+    <section style="margin-top:1.5rem">
+      <h2 class="section-title">Struktur Singkat</h2>
+      <div class="grid">
+        <div class="card"><strong>Kepala Sekolah</strong><p>Suparini, M.Pd</p></div>
+        <div class="card"><strong>Wakil Kurikulum</strong><p>Meto Firmansyah, S.Kom</p></div>
+        <div class="card"><strong>Wakil Kesiswaan</strong><p>Cecep Irwan Irawan, S.Pd</p></div>
+        <div class="card"><strong>Wakil Sarpras</strong><p>Irawan Dwi Adiwidiyanto, S.Pd</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> SMAN 103 Jakarta — Bidang Kurikulum</p>
+  </footer>
+
+  <button id="toTop" title="Kembali ke atas">↑</button>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', ()=>{toTop.style.display = (document.documentElement.scrollTop>200)?'block':'none'});
+    toTop.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+  </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kontak - Bidang Kurikulum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container"><h1>Kontak</h1><p>Bidang Kurikulum - SMAN 103 Jakarta</p></div>
+    <nav class="main-nav">
+      <div class="container">
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="visi-misi.html">Visi & Misi</a>
+        <a href="tugas.html">Tugas & Fungsi</a>
+        <a href="program.html">Program</a>
+        <a href="struktur.html">Struktur</a>
+        <a href="kegiatan.html">Kegiatan</a>
+        <a href="kontak.html" class="active">Kontak</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2 class="section-title">Kontak</h2>
+      <p><strong>Alamat:</strong> Jl. Mawar Merah VI, Malaka Jaya, Duren Sawit, Jakarta Timur</p>
+      <p><strong>Email:</strong> kurikulum@sman103jakarta.sch.id</p>
+      <p><strong>Telepon:</strong> (021) 57903020</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© <span id="year"></span> SMAN 103 Jakarta — Bidang Kurikulum</p></footer>
+  <button id="toTop" title="Kembali ke atas">↑</button>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();const toTop=document.getElementById('toTop');window.addEventListener('scroll',()=>{toTop.style.display=(document.documentElement.scrollTop>200)?'block':'none'});toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));</script>
+</body>
+</html>

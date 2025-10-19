@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Visi & Misi - Bidang Kurikulum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container"><h1>Visi & Misi</h1><p>Bidang Kurikulum - SMAN 103 Jakarta</p></div>
+    <nav class="main-nav">
+      <div class="container">
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="visi-misi.html" class="active">Visi & Misi</a>
+        <a href="tugas.html">Tugas & Fungsi</a>
+        <a href="program.html">Program</a>
+        <a href="struktur.html">Struktur</a>
+        <a href="kegiatan.html">Kegiatan</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2 class="section-title">Visi</h2>
+      <p>"Unggul dalam Akademik dan Non Akademik Berlandaskan Profil Pelajar Pancasila"</p>
+    </section>
+
+    <section style="margin-top:1rem" class="section-card">
+      <h2 class="section-title">Misi</h2>
+      <ul style="margin-top:.5rem">
+        <li>Meningkatkan keimanan dan ketakwaan peserta didik melalui perilaku religius.</li>
+        <li>Menyelenggarakan pembelajaran yang efektif, efisien, dan bermakna.</li>
+        <li>Mengembangkan potensi peserta didik melalui bimbingan dan ekstrakurikuler.</li>
+        <li>Menciptakan lingkungan sekolah yang aman dan kolaboratif.</li>
+        <li>Meningkatkan semangat kebhinekaan global melalui toleransi dan gotong royong.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© <span id="year"></span> SMAN 103 Jakarta — Bidang Kurikulum</p></footer>
+  <button id="toTop" title="Kembali ke atas">↑</button>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();const toTop=document.getElementById('toTop');window.addEventListener('scroll',()=>{toTop.style.display=(document.documentElement.scrollTop>200)?'block':'none'});toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));</script>
+</body>
+</html>

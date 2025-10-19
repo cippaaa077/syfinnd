@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paket Peminatan - SMAN 103 Jakarta</title>
+  <meta name="description" content="Paket Peminatan SMAN 103 Jakarta - Rincian Peminatan Kelas">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div>
+        <h1>Paket Peminatan</h1>
+        <p>SMAN 103 Jakarta — Rincian peminatan kelas untuk mendukung pembelajaran fokus dan unggul</p>
+      </div>
+      <div style="margin-left:auto;opacity:0.9">
+        <!-- bisa taruh logo di sini -->
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container">
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="visi-misi.html">Visi & Misi</a>
+        <a href="tugas.html">Tugas & Fungsi</a>
+        <a href="program.html">Program</a>
+        <a href="struktur.html">Struktur</a>
+        <a href="kegiatan.html">Kegiatan</a>
+        <a href="kontak.html">Kontak</a>
+        <a href="peminatan.html" class="active">Paket Peminatan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Paket Peminatan -->
+    <section style="margin-top:2rem">
+      <h2 class="section-title">Paket Peminatan</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>K1</strong>
+          <ul>
+            <li>Fisika</li>
+            <li>Kimia</li>
+            <li>Matematika Lanjut</li>
+            <li>Informatika</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>K2</strong>
+          <ul>
+            <li>Kimia</li>
+            <li>Matematika Lanjut</li>
+            <li>Biologi</li>
+            <li>Fisika</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>K3</strong>
+          <ul>
+            <li>Fisika</li>
+            <li>Kimia</li>
+            <li>Ekonomi</li>
+            <li>Biologi</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>K4</strong>
+          <ul>
+            <li>Matematika Lanjut</li>
+            <li>Geografi</li>
+            <li>Ekonomi</li>
+            <li>Informatika</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>K5</strong>
+          <ul>
+            <li>Biologi</li>
+            <li>Sosiologi</li>
+            <li>Ekonomi</li>
+            <li>Geografi</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>K6</strong>
+          <ul>
+            <li>Biologi</li>
+            <li>Sosiologi</li>
+            <li>Ekonomi</li>
+            <li>Geografi</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>K7</strong>
+          <ul>
+            <li>Sosiologi</li>
+            <li>Geografi</li>
+            <li>Ekonomi</li>
+            <li>Informatika</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> SMAN 103 Jakarta — Paket Peminatan</p>
+  </footer>
+
+  <button id="toTop" title="Kembali ke atas">↑</button>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', ()=>{toTop.style.display = (document.documentElement.scrollTop>200)?'block':'none'});
+    toTop.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+  </script>
+</body>
+</html>
